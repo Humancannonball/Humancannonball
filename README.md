@@ -1,10 +1,10 @@
-<img src="./assets/hero.svg" width="100%" alt="HUMANCANNONBALL. Cloud netrunner: security and platform engineering." />
+<img src="./hero.svg" width="100%" alt="HUMANCANNONBALL. Cloud netrunner: security and platform engineering." />
 
 **Cloud security and platform engineer.** I build ICE for corpo clouds, automate the dull gigs, and ship my own chrome after dark.
 
 <p align="center">
-  <a href="https://amberdetect.com"><img src="./assets/amberdetect.svg" width="49%" alt="AmberDetect: black ICE for YouTube comments. Finds signal, flags spam and toxicity." /></a>
-  <a href="https://github.com/Humancannonball/LumaKnob"><img src="./assets/lumaknob.svg" width="49%" alt="LumaKnob: Windows display control that dims monitors below the hardware minimum." /></a>
+  <a href="https://amberdetect.com"><img src="./amberdetect.svg" width="49%" alt="AmberDetect: black ICE for YouTube comments. Finds signal, flags spam and toxicity." /></a>
+  <a href="https://github.com/Humancannonball/LumaKnob"><img src="./lumaknob.svg" width="49%" alt="LumaKnob: Windows display control that dims monitors below the hardware minimum." /></a>
 </p>
 
 <p align="center">
