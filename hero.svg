@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Humancannonball. Cloud netrunner: security and platform engineering.">
+<style>
+.t{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-weight:700}
+.g{fill:none;stroke-width:15;stroke-linejoin:miter;stroke-miterlimit:3}
+.a4{animation:s4 6s cubic-bezier(.2,.8,.2,1) infinite}@keyframes s4{0%,58%,100%{transform:translateX(-20px)}66%,80%{transform:translateX(-52px)}}
+.a3{animation:s3 6s cubic-bezier(.2,.8,.2,1) infinite}@keyframes s3{0%,58%,100%{transform:translateX(-15px)}66%,80%{transform:translateX(-39px)}}
+.a2{animation:s2 6s cubic-bezier(.2,.8,.2,1) infinite}@keyframes s2{0%,58%,100%{transform:translateX(-10px)}66%,80%{transform:translateX(-26px)}}
+.a1{animation:s1 6s cubic-bezier(.2,.8,.2,1) infinite}@keyframes s1{0%,58%,100%{transform:translateX(-5px)}66%,80%{transform:translateX(-13px)}}
+.run{animation:run 6s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes run{0%,58%,100%{transform:translateX(0)}66%,80%{transform:translateX(14px)}}
+.cut{animation:cut 6s steps(1) infinite}
+@keyframes cut{0%,57%,63%,100%{transform:translateX(0)}58%{transform:translateX(-16px)}60%{transform:translateX(12px)}61.5%{transform:translateX(-6px)}}
+.w{animation:w 5s steps(1) infinite}@keyframes w{0%,100%{opacity:1}47%{opacity:.45}50%{opacity:1}53%{opacity:.6}56%{opacity:1}}
+.b{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="f"><path d="M0 0H1156L1200 44V380H44L0 336Z"/></clipPath>
+<clipPath id="c1"><path d="M-60 -20H1200V31H-60ZM-60 47H1200V110H-60Z"/></clipPath>
+<clipPath id="c2"><path d="M-60 30H1200V48H-60Z"/></clipPath>
+<pattern id="h" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H8V16H0Z" fill="#08080C"/></pattern>
+<pattern id="l" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4V1H0Z" fill="#08080C" opacity=".07"/></pattern>
+<g id="n"><path transform="translate(0 0)" d="M0 0V80M50 0V80M0 40H50"/><path transform="translate(72 0)" d="M0 0V66L14 80H50V0"/><path transform="translate(144 0)" d="M0 80V0L25 32L50 0V80"/><path transform="translate(216 0)" d="M0 80V14L14 0H50V80M0 50H50"/><path transform="translate(288 0)" d="M0 80V0L50 80V0"/><path transform="translate(360 0)" d="M50 0H14L0 14V66L14 80H50"/><path transform="translate(432 0)" d="M0 80V14L14 0H50V80M0 50H50"/><path transform="translate(504 0)" d="M0 80V0L50 80V0"/><path transform="translate(576 0)" d="M0 80V0L50 80V0"/><path transform="translate(648 0)" d="M14 0H50V66L36 80H0V14Z"/><path transform="translate(720 0)" d="M0 80V0L50 80V0"/><path transform="translate(792 0)" d="M0 0H38L50 12V28L40 38L50 48V68L38 80H0ZM0 38H40"/><path transform="translate(864 0)" d="M0 80V14L14 0H50V80M0 50H50"/><path transform="translate(936 0)" d="M0 0V66L14 80H50"/><path transform="translate(1008 0)" d="M0 0V66L14 80H50"/></g>
+</defs>
+<g clip-path="url(#f)">
+<path d="M0 0H1200V303H0Z" fill="#FCEE0A"/>
+<path d="M0 0H1200V303H0Z" fill="url(#l)"/>
+<g class="t" font-size="16" fill="#08080C">
+<text x="62" y="46">NIGHT CITY // NET ACCESS</text>
+<text x="1138" y="46" text-anchor="end">SANDEVISTAN <tspan class="b">&#9608;</tspan> ONLINE</text>
+</g>
+<path d="M62 60H1138" stroke="#08080C" stroke-width="3"/>
+<path d="M-10 304L-10 256L25 256L25 233h28v-16h4v16L81 233L81 244h18v-16h4v16L117 244L117 263h42v-16h4v16L201 263L201 212L247 212L247 241L322 241L322 216h29v-16h4v16L379 216L379 269L431 269L431 249h27v-16h4v16L486 249L486 215L560 215L560 264L605 264L605 269L693 269L693 236h24v-16h4v16L741 236L741 248L800 248L800 243h37v-16h4v16L875 243L875 240L924 240L924 204L998 204L998 252h32v-16h4v16L1061 252L1061 266h33v-16h4v16L1127 266L1127 232L1180 232L1180 209L1222 209L1210 304Z" fill="#08080C"/>
+<path class="w" d="M-2 281h5v4h-5zM10 294h5v4h-5zM33 245h5v4h-5zM45 245h5v4h-5zM33 258h5v4h-5zM45 258h5v4h-5zM69 258h5v4h-5zM101 269h5v4h-5zM89 282h5v4h-5zM101 282h5v4h-5zM125 275h5v4h-5zM161 275h5v4h-5zM173 275h5v4h-5zM173 288h5v4h-5zM185 288h5v4h-5zM233 224h5v4h-5zM209 237h5v4h-5zM221 237h5v4h-5zM233 250h5v4h-5zM209 263h5v4h-5zM221 276h5v4h-5zM233 276h5v4h-5zM221 289h5v4h-5zM303 253h5v4h-5zM255 266h5v4h-5zM255 279h5v4h-5zM267 292h5v4h-5zM291 292h5v4h-5zM303 292h5v4h-5zM330 228h5v4h-5zM366 254h5v4h-5zM342 267h5v4h-5zM354 267h5v4h-5zM366 267h5v4h-5zM330 280h5v4h-5zM354 280h5v4h-5zM366 280h5v4h-5zM366 293h5v4h-5zM494 227h5v4h-5zM506 227h5v4h-5zM530 227h5v4h-5zM518 240h5v4h-5zM530 240h5v4h-5zM518 253h5v4h-5zM530 253h5v4h-5zM542 253h5v4h-5zM494 266h5v4h-5zM506 266h5v4h-5zM506 279h5v4h-5zM530 279h5v4h-5zM530 292h5v4h-5zM592 276h5v4h-5zM592 289h5v4h-5zM613 281h5v4h-5zM637 281h5v4h-5zM673 281h5v4h-5zM673 294h5v4h-5zM701 248h5v4h-5zM713 248h5v4h-5zM701 261h5v4h-5zM749 260h5v4h-5zM773 260h5v4h-5zM761 273h5v4h-5zM749 286h5v4h-5zM785 286h5v4h-5zM808 255h5v4h-5zM820 255h5v4h-5zM832 281h5v4h-5zM808 294h5v4h-5zM895 252h5v4h-5zM907 252h5v4h-5zM968 216h5v4h-5zM956 229h5v4h-5zM932 242h5v4h-5zM932 255h5v4h-5zM980 268h5v4h-5zM956 294h5v4h-5zM968 294h5v4h-5zM980 294h5v4h-5zM1030 264h5v4h-5zM1042 277h5v4h-5zM1030 290h5v4h-5zM1081 278h5v4h-5zM1105 291h5v4h-5zM1135 257h5v4h-5zM1159 257h5v4h-5zM1147 283h5v4h-5zM1159 283h5v4h-5zM1147 296h5v4h-5zM1212 234h5v4h-5zM1188 247h5v4h-5zM1212 247h5v4h-5zM1188 273h5v4h-5zM1200 273h5v4h-5zM1200 286h5v4h-5z" fill="#FCEE0A"/>
+<path d="M0 302H1200V380H0Z" fill="#08080C"/>
+<g transform="translate(71.0 92)">
+<g class="a4"><use href="#n" class="g" stroke="#7A3CFF"/></g>
+<g class="a3"><use href="#n" class="g" stroke="#FF2A6D"/></g>
+<g class="a2"><use href="#n" class="g" stroke="#39FF88"/></g>
+<g class="a1"><use href="#n" class="g" stroke="#00E5FF"/></g>
+<g class="run">
+<use href="#n" class="g" stroke="#FCEE0A" style="stroke-width:23px"/>
+<g clip-path="url(#c1)"><use href="#n" class="g" stroke="#08080C"/></g>
+<g class="cut"><g clip-path="url(#c2)"><use href="#n" class="g" stroke="#08080C"/></g></g>
+</g>
+</g>
+<text class="t" x="62" y="350" font-size="25" fill="#FCEE0A" textLength="700" lengthAdjust="spacingAndGlyphs">CLOUD NETRUNNER // SECURITY + PLATFORM</text>
+<path d="M870 330H1138V352H870Z" fill="#FCEE0A"/><path d="M870 330H1138V352H870Z" fill="url(#h)"/>
+</g>
+</svg>

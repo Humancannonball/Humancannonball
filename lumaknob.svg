@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="LumaKnob: Windows display control that dims monitors below the hardware minimum.">
+<style>
+.t{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.r{animation:r 5s ease-in-out infinite;transform-box:view-box;transform-origin:478px 118px}
+@keyframes r{0%,100%{transform:rotate(-120deg)}50%{transform:rotate(60deg)}}
+.d{animation:d 5s ease-in-out infinite}@keyframes d{0%,100%{opacity:.12}50%{opacity:1}}
+.q0{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0s cubic-bezier(.2,.8,.2,1) infinite both}.q1{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.15s cubic-bezier(.2,.8,.2,1) infinite both}.q2{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.3s cubic-bezier(.2,.8,.2,1) infinite both}.q3{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.44999999999999996s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes q{0%,100%{transform:scaleX(.45)}18%,88%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="f"><path d="M0 0H566L600 34V300H34L0 266Z"/></clipPath></defs>
+<g clip-path="url(#f)">
+<path d="M0 0H600V300H0Z" fill="#08080C"/>
+<path d="M0 0H12V300H0Z" fill="#FF2A6D"/>
+<text class="t" x="40" y="48" font-size="19" font-weight="700" fill="#FF2A6D">GIG 02 // WINDOWS</text>
+<circle class="d" cx="478" cy="118" r="50" fill="#FCEE0A" opacity=".5"/><circle cx="478" cy="118" r="38" fill="#08080C" stroke="#FCEE0A" stroke-width="5"/><path d="M427.8 147.0L417.4 153.0M420.3 124.1L408.4 125.3M422.8 100.1L411.4 96.4M434.9 79.2L426.0 71.2M454.4 65.0L449.5 54.1M478.0 60.0L478.0 48.0M501.6 65.0L506.5 54.1M521.1 79.2L530.0 71.2M533.2 100.1L544.6 96.4M535.7 124.1L547.6 125.3M528.2 147.0L538.6 153.0" stroke="#FF2A6D" stroke-width="5"/><path class="r" d="M478 118V86" stroke="#FCEE0A" stroke-width="7"/>
+<text class="t" x="40" y="196" font-size="42" font-weight="800" fill="#FCEE0A">LumaKnob</text>
+<text class="t" x="40" y="232" font-size="21" fill="#E9E9EF">Kiroshi-grade display control.</text>
+<text class="t" x="40" y="261" font-size="21" fill="#E9E9EF">Dims below the hardware floor.</text>
+</g>
+<path d="M1.5 1.5H565.4L598.5 34.6V298.5H34.6L1.5 265.4Z" fill="none" stroke="#FF2A6D" stroke-width="3"/>
+</svg>

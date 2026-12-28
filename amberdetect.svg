@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="AmberDetect: black ICE for YouTube comments. Finds signal, flags spam and toxicity.">
+<style>
+.t{font-family:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.r{animation:r 5s ease-in-out infinite;transform-box:view-box;transform-origin:478px 118px}
+@keyframes r{0%,100%{transform:rotate(-120deg)}50%{transform:rotate(60deg)}}
+.d{animation:d 5s ease-in-out infinite}@keyframes d{0%,100%{opacity:.12}50%{opacity:1}}
+.q0{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0s cubic-bezier(.2,.8,.2,1) infinite both}.q1{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.15s cubic-bezier(.2,.8,.2,1) infinite both}.q2{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.3s cubic-bezier(.2,.8,.2,1) infinite both}.q3{transform-box:fill-box;transform-origin:0 0;animation:q 5s 0.44999999999999996s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes q{0%,100%{transform:scaleX(.45)}18%,88%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="f"><path d="M0 0H566L600 34V300H34L0 266Z"/></clipPath></defs>
+<g clip-path="url(#f)">
+<path d="M0 0H600V300H0Z" fill="#08080C"/>
+<path d="M0 0H12V300H0Z" fill="#00E5FF"/>
+<text class="t" x="40" y="48" font-size="19" font-weight="700" fill="#00E5FF">GIG 01 // AI</text>
+<g class="q0"><path d="M372 66h10v13h-10zM390 66h170l-7 13H390z" fill="#00E5FF"/></g><g class="q1"><path d="M372 90h10v13h-10zM390 90h132l-7 13H390z" fill="#39FF88"/></g><g class="q2"><path d="M372 114h10v13h-10zM390 114h98l-7 13H390z" fill="#FCEE0A"/></g><g class="q3"><path d="M372 138h10v13h-10zM390 138h60l-7 13H390z" fill="#FF2A6D"/></g>
+<text class="t" x="40" y="196" font-size="42" font-weight="800" fill="#FCEE0A">AmberDetect</text>
+<text class="t" x="40" y="232" font-size="21" fill="#E9E9EF">Black ICE for YouTube comments.</text>
+<text class="t" x="40" y="261" font-size="21" fill="#E9E9EF">Finds signal. Flags the toxic.</text>
+</g>
+<path d="M1.5 1.5H565.4L598.5 34.6V298.5H34.6L1.5 265.4Z" fill="none" stroke="#00E5FF" stroke-width="3"/>
+</svg>
